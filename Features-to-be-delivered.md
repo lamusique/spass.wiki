@@ -7,7 +7,7 @@
     1. matching expectations
         1. ✅exact matching
         1. partial matching
-            1. 🔺🔲regex
+            1. 🔺✅regex
             1. 🔲traversing XPath
 1. REST mock
     1. ✅Respond with a response in GET matched with an expected URI structure and an ID.
@@ -17,7 +17,7 @@
     1. 🔲Respond with a response in every method.
 1. Classic GET mock
     - for a GET URI with query strings
-    1. 🔺🔲Respond with a response in GET matched with only an expected parameters.
+    1. 🔺✅Respond with a response in GET matched with only an expected parameters.
 1. Persistent data mock
     - 🔽🔲A request really changes data like in a real web service with a database
 1. Logging
