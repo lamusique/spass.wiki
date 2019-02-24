@@ -14,6 +14,7 @@
         1. Switch Content-Type
             1. 🔺🔲XML/JSON based on URI
             1. 🔲XML/JSON based on Accept header
+    1. 🔲Respond with a response in every method.
 1. Classic GET mock
     - for a GET URI with query strings
     1. 🔺🔲Respond with a response in GET matched with only an expected parameters.
