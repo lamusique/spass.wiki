@@ -18,8 +18,9 @@
 1. Classic GET mock
     - for a GET URI with query strings
     1. 🔺✅Respond with a response in GET matched with only an expected parameters.
-1. Persistent data mock
-    - 🔽🔲A request really changes data like in a real web service with a database
+1. 🔽Persistent data mock
+    1. 🔽🔲A request really changes data like in a real web service with a database
+    1. 🔽🔲Respond with `Created` to POST creating an entity rather than `Ok`.
 1. Logging
     1. 🔺✅Fully cover a request and a response.
     1. 🔺✅Log distinct readable communications.
