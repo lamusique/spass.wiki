@@ -17,9 +17,12 @@
 1. Classic GET mock
     - for a GET URI with query strings
     1. 🔲Respond with a response in GET matched with only an expected parameters.
+1. Persistent data mock
+    - 🔲A request really changes data like in a real web service with a database
 1. Logging
     1. 🔲Fully cover a request and a response.
     1. 🔲Log distinct communications.
+    1. 🔲Record requests and responses in a database
 1. Performance
     1. 🔲Matching expected files can be speeded up with in-memory and monitoring file changes.
 1. Web UI❓
