@@ -15,11 +15,12 @@
             1. 🔺✅XML/JSON based on URI
             1. ✅XML/JSON based on Accept header
     1. ✅Respond with a response in every method.
-    1. 🔺🔲Get a terminal of a URI to have not only an item but also a collection.
-    1. 🔺🔲GET method with query strings
+    1. 🔺✅Get a terminal of a URI to have not only an item but also a collection.
+    1. 🔺✅GET method with query strings
+    1. ✅Respond with as conditional a response as SOAP
 1. Classic GET mock
     - Respond with a response to a GET URI with query strings
-    1. 🔲Respond with a JSON response, as well as an XML response.
+    1. ✅Respond with a JSON response, as well as an XML response.
     1. 🔺✅Respond with a response in GET matched with only an expected parameters.
 1. 🔽Persistent data mock
     1. 🔽🔲A request really changes data like in a real web service with a database
