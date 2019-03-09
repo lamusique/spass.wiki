@@ -22,6 +22,8 @@
     - Respond with a response to a GET URI with query strings
     1. ✅Respond with a JSON response, as well as an XML response.
     1. 🔺✅Respond with a response in GET matched with only an expected parameters.
+1. Total Generic mock
+    1. One mock URI acts all kinds of APIs.
 1. 🔽Persistent data mock
     1. 🔽🔲A request really changes data like in a real web service with a database
     1. 🔽🔲Respond with `Created` to POST creating an entity rather than `Ok`.
