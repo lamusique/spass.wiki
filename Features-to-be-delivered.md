@@ -35,6 +35,7 @@
 1. Performance
     1. 🔲Matching expected files can be speeded up with in-memory and monitoring file changes.
 1. Web UI❓
+    - for running not on the local but on the remote, where one can't edit files directly.
     1. 🔲Configure on the browser.
     1. 🔲Store configuration in a database.
 
