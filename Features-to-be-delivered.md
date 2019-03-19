@@ -18,6 +18,7 @@
     1. 🔺✅Get a terminal of a URI to have not only an item but also a collection.
     1. 🔺✅GET method with query strings
     1. ✅Respond with as conditional a response as SOAP
+    1. 🔽🔲Recognise Content-Type for a request and Accept for a response separately.
 1. Classic GET mock
     - Respond with a response to a GET URI with query strings
     1. ✅Respond with a JSON response, as well as an XML response.
