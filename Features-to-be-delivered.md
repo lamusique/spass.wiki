@@ -9,6 +9,7 @@
         1. partial matching
             1. 🔺✅regex
             1. 🔲traversing XPath
+    1. ✅Recongnise either SOAP 1.1 or 1.2 strictly.
 1. REST mock
     1. ✅Respond with a response in GET matched with an expected URI structure and an ID.
         1. Switch Content-Type
